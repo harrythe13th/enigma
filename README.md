@@ -35,7 +35,7 @@ Beyond the application itself, Enigma demonstrates how a modern application can 
 - Self-hosted deployment.
 - Easy service management through Docker Compose.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Technology     | Purpose                                       |
 | -------------- | --------------------------------------------- |
@@ -47,7 +47,7 @@ Beyond the application itself, Enigma demonstrates how a modern application can 
 | Linux          | Deployment environment                        |
 | AWS            | Cloud infrastructure (deployment environment) |
 
-## 🏗️ Architecture
+## Architecture
 
 Enigma follows a containerized, multi-service architecture consisting of the application and Redis.
 
