@@ -1,0 +1,19 @@
+services:
+  redis:
+    image: valkey/valkey:7-alpine
+    command: valkey-server --save "" --appendonly no
+    tmpfs:
+      - /data
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: enigma:latest
+    restart: unless-stopped
+    depends_on:
+      - redis
+    environment:
+      SIZE_LIMIT: 30 MiB
+    ports:
+      - "8000:8000"
